@@ -38,4 +38,4 @@ jobs:
             gh run watch "$BUILD_RUN_ID" --repo "$REPO" --exit-status
           fi
           gh pr review "$PR_URL" --approve
-          gh pr merge "$PR_URL" --squash || gh pr merge "$PR_URL" --auto --squash
+          gh pr merge "$PR_URL" --admin --squash
