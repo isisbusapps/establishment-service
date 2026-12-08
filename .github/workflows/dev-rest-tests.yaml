@@ -50,7 +50,7 @@ jobs:
           ADMIN_API_KEY: ${{ secrets.ADMIN_API_KEY }}
           ISISBUSAPPS_CI_FED_ID: ${{ secrets.ISISBUSAPPS_CI_FED_ID }}
           ISISBUSAPPS_CI_PASSWORD: ${{ secrets.ISISBUSAPPS_CI_PASSWORD }}
-          DB_USERNAME: ${{ secrets.DEV_USERDBUSERNAME }}
-          DB_PASSWORD: ${{ secrets.DEV_USERDBPASSWORD }}
-          DB_URL: ${{ secrets.DEV_DATABASEURL }}
+          DB_USERNAME: ${{ secrets.ISISUSER_DB_USERNAME }}
+          DB_PASSWORD: ${{ secrets.ISISUSER_DB_PASSWORD }}
+          DB_URL: ${{ secrets.ISISUSER_DB_URL }}
         run: mvn -B clean test -D'userOfficeTest.restUri'=$REST_URI -D'db.url'=$DB_URL -D'db.username'=$DB_USERNAME -D'db.password'=$DB_PASSWORD -f establishment-rest-service-test/pom.xml
