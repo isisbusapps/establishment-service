@@ -52,5 +52,5 @@ jobs:
           ISISBUSAPPS_CI_PASSWORD: ${{ secrets.ISISBUSAPPS_CI_PASSWORD }}
           DB_USERNAME: ${{ secrets.ISISUSER_DB_USERNAME }}
           DB_PASSWORD: ${{ secrets.ISISUSER_DB_PASSWORD }}
-          DB_URL: ${{ secrets.ISISUSER_DB_URL }}
+          DB_URL: ${{ secrets.ISISUSER_ORACLE_DB_URL }}
         run: mvn -B clean test -D'userOfficeTest.restUri'=$REST_URI -D'db.url'=$DB_URL -D'db.username'=$DB_USERNAME -D'db.password'=$DB_PASSWORD -f establishment-rest-service-test/pom.xml
